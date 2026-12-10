@@ -100,3 +100,5 @@ h1 em { color: var(--orange); font-style: normal; }
   .project-card { min-height: 300px; }
   .footer-bottom { align-items: flex-start; flex-direction: column; gap: 12px; }
 }
+
+.project-links{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.project-links .project-link{display:inline-flex}
